@@ -1,43 +1,61 @@
 # PlacementPulse AI
 
-PlacementPulse AI is a placement management and analytics project for students, placement officers, recruiters, and administrators.
+PlacementPulse AI is a placement management and analytics MVP built with MySQL, Express.js, React, and Vite.
 
-## MVP Scope
+## Features
 
-This repository is intentionally starting with the database layer first:
-
-- MySQL schema
-- Constraints and indexes
-- Views
-- Stored procedures
-- Triggers
-- Sample data
-- SQL practice/reporting queries
-
-AI, ML, email notifications, Docker, Redis, Power BI, chatbot, recommendation engine, and CI/CD are planned as future enhancements after the placement-ready MVP is complete.
+- MySQL database layer with schema, constraints, indexes, views, procedures, triggers, sample data, and 100 SQL queries.
+- Express MVC backend with JWT authentication, refresh tokens, role middleware, validation, error handling, Swagger UI, CRUD APIs, and analytics APIs.
+- React frontend with protected routes, login/register, dashboard, analytics charts, resource tables, filtering, sorting, pagination, CSV export, Excel-readable export, responsive layout, and dark mode.
 
 ## Project Structure
 
 ```text
 PlacementPulse-AI/
-  backend/
-  database/
-  dataset/
-  docs/
-  frontend/
+  backend/     Express API
+  database/    MySQL database layer
+  docs/        Architecture, API, deployment, environment docs
+  frontend/    React Vite app
 ```
 
-## Database Setup
+## Quick Start
 
-Open MySQL Workbench or the MySQL CLI and run the files in this order:
+1. Create the database in MySQL by running the SQL files in `database/` in this order:
+   `schema.sql`, `constraints.sql`, `indexes.sql`, `views.sql`, `procedures.sql`, `triggers.sql`, `sample_data.sql`.
+2. Copy `backend/.env.example` to `backend/.env` and update MySQL credentials.
+3. Start the backend:
 
-1. `database/schema.sql`
-2. `database/constraints.sql`
-3. `database/indexes.sql`
-4. `database/views.sql`
-5. `database/procedures.sql`
-6. `database/triggers.sql`
-7. `database/sample_data.sql`
-8. `database/queries.sql`
+```bash
+cd backend
+npm install
+npm run dev
+```
 
-The schema creates and uses the `placementpulse` database.
+4. Copy `frontend/.env.example` to `frontend/.env`.
+5. Start the frontend:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+## Checks
+
+```bash
+cd backend
+npm run lint
+npm test
+
+cd ../frontend
+npm run lint
+npm run build
+```
+
+## Documentation
+
+- [Architecture](docs/ARCHITECTURE.md)
+- [API Documentation](docs/API_DOCUMENTATION.md)
+- [Deployment Guide](docs/DEPLOYMENT_GUIDE.md)
+- [Environment Variables](docs/ENVIRONMENT_VARIABLES.md)
+- [TODO](docs/TODO.md)
