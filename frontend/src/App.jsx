@@ -8,6 +8,7 @@ import Login from './pages/Login.jsx';
 import NotFound from './pages/NotFound.jsx';
 import Profile from './pages/Profile.jsx';
 import Register from './pages/Register.jsx';
+import Reports from './pages/Reports.jsx';
 import ResourcePage from './pages/ResourcePage.jsx';
 import Settings from './pages/Settings.jsx';
 import { resourceConfigs } from './utils/resourceConfigs.js';
@@ -22,6 +23,7 @@ function App() {
           <Route index element={<Navigate to="/dashboard" replace />} />
           <Route path="/dashboard" element={<Dashboard />} />
           <Route path="/analytics" element={<Analytics />} />
+          <Route path="/reports" element={<Reports />} />
           <Route path="/profile" element={<Profile />} />
           <Route path="/settings" element={<Settings />} />
           {resourceConfigs.map((resource) => (
